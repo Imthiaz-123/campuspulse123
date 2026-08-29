@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusPulse — Login</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+
+<body>
+
+  <!-- LOGIN -->
+  <section id="loginPage" class="login-page">
+
+    <div class="login-wrapper">
+
+      <div class="login-banner">
+        <h1>CampusPulse</h1>
+        <p>College Management Dashboard</p>
+      </div>
+
+      <form id="loginForm" class="login-card">
+
+        <h2>Sign In</h2>
+
+        <p class="login-hint">
+          Use your CampusPulse credentials
+        </p>
+
+        <div class="field">
+          <label for="username">Username</label>
+          <input
+            id="username"
+            type="text"
+            placeholder="Username"
+            autocomplete="username"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="password">Password</label>
+          <input
+            id="password"
+            type="password"
+            placeholder="Password"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="role">Role</label>
+
+          <select id="role" required>
+            <option value="STUDENT">STUDENT</option>
+            <option value="STAFF">STAFF</option>
+            <option value="ADMIN">ADMIN</option>
+          </select>
+
+        </div>
+
+        <button
+          id="loginButton"
+          class="primary-button"
+          type="submit"
+        >
+          Login
+        </button>
+
+        <div id="loginError" class="login-message"></div>
+
+        <button
+          id="forgotPassword"
+          class="forgot-button"
+          type="button"
+        >
+          Forgot password?
+        </button>
+
+      </form>
+
+    </div>
+
+    <div class="login-footer">
+      © 2026 CampusPulse
+    </div>
+
+  </section>
+
+
+  <!-- APPLICATION -->
+  <section id="appPage" class="app-page hidden">
+
+    <aside class="sidebar">
+
+      <div class="sidebar-logo">
+        CampusPulse
+      </div>
+
+      <nav
+        id="nav"
+        class="sidebar-nav"
+      ></nav>
+
+      <div class="sidebar-bottom">
+
+        <button
+          id="logoutButton"
+          class="logout-button"
+        >
+          Logout
+        </button>
+
+      </div>
+
+    </aside>
+
+
+    <main class="main">
+
+      <header class="header">
+
+        <div>
+
+          <h1 id="pageTitle">
+            Dashboard
+          </h1>
+
+          <p id="pageSubtitle">
+            Campus utility overview
+          </p>
+
+        </div>
+
+        <div
+          id="userLabel"
+          class="user-label"
+        ></div>
+
+      </header>
+
+
+      <section
+        id="content"
+        class="content"
+      ></section>
+
+    </main>
+
+  </section>
+
+
+  <div
+    id="toast"
+    class="toast"
+  ></div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+# Compiled Java output
+out/
+
+# VS Code
+.vscode/
+
+# Java build files
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+.env
