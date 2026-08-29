@@ -87,12 +87,13 @@ public class CampusPulseApi {
     }
 
     @GetMapping("/readings")
-    public List<UtilityReading> readings(@RequestParam(required=false) Integer hostelId,
-                                         @RequestParam(required=false) String from,
-                                         @RequestParam(required=false) String to,
-                                         @RequestParam(required=false) UtilityType type,
-                                         @RequestParam(required=false) ReadingStatus status,
-                                         HttpSession s) {
+    public List<UtilityReading> readings(
+        @RequestParam(name = "hostelId", required = false) Integer hostelId,
+        @RequestParam(name = "from", required = false) String from,
+        @RequestParam(name = "to", required = false) String to,
+        @RequestParam(name = "type", required = false) UtilityType type,
+        @RequestParam(name = "status", required = false) ReadingStatus status,
+        HttpSession s) {
         requireLogin(s);
         return utility.filterReadings(hostelId, parseDate(from), parseDate(to), type, status);
     }
